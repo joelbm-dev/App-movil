@@ -1,10 +1,14 @@
 import React from "react";
-import { View, Text, Button } from "react-native";
+import { View, Text, ImageBackground } from "react-native";
+
+import booksBackground from "../../assets/backgrounds/booksBackground.jpg";
 
 export default function BooksScreen() {
   return (
     <View>
-      <Text>Books Screen</Text>
+      <ImageBackground source={booksBackground}>
+        <Text>Books Screen</Text>
+      </ImageBackground>
     </View>
   );
 }

@@ -1,10 +1,14 @@
 import React from "react";
-import { View, Text, Button } from "react-native";
+import { View, Text, ImageBackground } from "react-native";
+
+import animesBackground from "../../assets/backgrounds/animesBackground.jpg";
 
 export default function AnimesScreen() {
   return (
     <View>
-      <Text>Animes Screen</Text>
+      <ImageBackground source={animesBackground}>
+        <Text>Animes Screen</Text>
+      </ImageBackground>
     </View>
   );
 }
