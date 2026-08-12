@@ -36,6 +36,7 @@
 ---
 
 ## 📚 Documentación Externa
+* [React Native](https://reactnative.dev/docs/environment-setup)
 * [React Navigation](https://reactnavigation.org/docs/getting-started)
 * [Axios](https://axios.rest/pages/getting-started/first-steps)
 
