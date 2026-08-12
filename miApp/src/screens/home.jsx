@@ -17,6 +17,9 @@ export default function Home({ navigation }) {
       <Link screen="Music" style={{ color: "blue", marginTop: 10 }}>
         Ir a la pantalla de música
       </Link>
+      <Link screen="Profile" style={{ color: "blue", marginTop: 10 }}>
+        Ir a la pantalla de perfil
+      </Link>
     </View>
   );
 }
